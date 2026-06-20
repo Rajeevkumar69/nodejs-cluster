@@ -1,0 +1,27 @@
+{
+  "name": "nodejs-cluster",
+  "version": "1.0.0",
+  "description": "How to scale your Node.js application using cluster among all the clients",
+  "keywords": [
+    "Node.js",
+    "Express.Js",
+    "Cluster",
+    "Scale",
+    "Nodejs",
+    "Application"
+  ],
+  "license": "ISC",
+  "author": "rajeev",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "nodemon index.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
